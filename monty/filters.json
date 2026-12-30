@@ -1,0 +1,70 @@
+{
+ "steady": {
+  "c": {
+   "ridge": 0.1,
+   "shrink": 0.1,
+   "eb": 0.5,
+   "hetero": 0.5,
+   "qinf": 1.0,
+   "rho": 0.985,
+   "warps": "on"
+  },
+  "o": {
+   "huber": 2.5,
+   "tau": 12.0,
+   "memo": 0.9,
+   "sweeps": 3
+  }
+ },
+ "trusting": {
+  "c": {
+   "ridge": 0.02,
+   "shrink": 0.02,
+   "eb": 0.5,
+   "hetero": 0.0,
+   "qinf": 1.0,
+   "rho": 0.985
+  },
+  "o": {
+   "huber": 3.0,
+   "tau": 40.0,
+   "memo": 0.97,
+   "sweeps": 3
+  }
+ },
+ "wary": {
+  "c": {
+   "ridge": 0.1,
+   "shrink": 0.1,
+   "eb": 0.5,
+   "hetero": 0.5,
+   "qinf": 1.0,
+   "rho": 0.985,
+   "warps": "on"
+  },
+  "o": {
+   "huber": 1.5,
+   "tau": 4.0,
+   "memo": 0.98,
+   "sweeps": 3
+  }
+ },
+ "still": {
+  "c": {
+   "ridge": 0.1,
+   "shrink": 0.1,
+   "eb": 0.5,
+   "hetero": 0.5,
+   "qinf": 1.0,
+   "rho": 0.985,
+   "warps": "on"
+  },
+  "o": {
+   "huber": 2.0,
+   "tau": 12.0,
+   "memo": 0.97,
+   "sweeps": 3,
+   "temporal": false
+  }
+ }
+}
